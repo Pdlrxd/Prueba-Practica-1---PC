@@ -1,0 +1,15 @@
+[tool.black]
+line-length = 100
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gamescout"
+version = "0.1.0"
+description = "Scraper y procesador de datos de videojuegos"
+
+# Le indicamos explícitamente a setuptools cuál es la carpeta del código fuente
+[tool.setuptools]
+packages = ["gamescout"]

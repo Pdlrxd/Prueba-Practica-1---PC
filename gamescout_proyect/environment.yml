@@ -1,0 +1,16 @@
+name: eval_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - make
+  - pip
+  - pip:
+      - black==23.11.0
+      - flake8==6.1.0
+      - mypy==1.7.1
+      - pytest==7.4.3
+      - sqlmodel==0.0.14
+      - selenium==4.16.0
+      - webdriver-manager==4.0.1
