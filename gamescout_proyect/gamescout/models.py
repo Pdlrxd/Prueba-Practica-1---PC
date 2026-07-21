@@ -10,7 +10,7 @@ from typing import List, Optional
 from sqlmodel import Field, Relationship, SQLModel, create_engine
 
 # Configuración del motor de base de datos SQLite
-SQLITE_FILE_NAME = "gamescout.db"
+SQLITE_FILE_NAME = "data/gamescout.db"
 SQLITE_URL = f"sqlite:///{SQLITE_FILE_NAME}"
 
 # echo=True permite ver las sentencias SQL generadas en consola (útil en desarrollo)
